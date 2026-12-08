@@ -12,18 +12,19 @@
     <div class="vignette"></div>
     <header class="topbar">
       <a class="brand" href="#" aria-label="Skyline Scramble home"><span class="brand-icon">✦</span><span>SKYLINE<br><b>SCRAMBLE</b></span></a>
-      <div class="top-center"><span class="round-dot"></span> THE SKY HIGH RUN <span class="divider"></span> ROUND 01</div>
+      <div class="top-center"><span class="round-dot"></span> <span id="round-name">THE SKY HIGH RUN</span> <span class="divider"></span> <span id="round-number">ROUND 01 / 03</span></div>
       <button class="icon-button sound-button" id="sound" aria-label="Toggle sound" title="Toggle sound">♫</button>
     </header>
     <div class="hud">
-      <div class="level-chip"><span class="level-icon">⚑</span><div><small>YOU'RE PLAYING</small><strong>Sky High Run</strong></div></div>
+      <div class="level-chip"><span class="level-icon">⚑</span><div><small>YOU'RE PLAYING</small><strong id="level-name">Sky High Run</strong></div></div>
       <div class="progress-wrap"><div class="progress-label"><span>COURSE PROGRESS</span><b id="progress-text">0%</b></div><div class="progress-track"><div id="progress-fill"></div><span>★</span></div></div>
       <div class="timer"><small>YOUR TIME</small><strong id="timer">00:00<span>.00</span></strong></div>
     </div>
+    <aside class="minimap" aria-label="Course map"><div class="map-heading"><span>COURSE MAP</span><b id="race-rank">1 / 5</b></div><canvas id="map" width="180" height="260" aria-label="Map showing you, other racers, obstacles and finish"></canvas><div class="map-legend"><i></i> YOU <i></i> BOTS</div></aside>
     <section class="intro" id="intro">
       <div class="eyebrow"><span>✦</span> THE ULTIMATE OBSTACLE RUN</div>
       <h1>READY, SET,<br><em>BOUNCE!</em></h1>
-      <p>Dash, jump, and wobble your way to the finish line. The sky's the limit!</p>
+      <p>Race four bots across three courses. Jump the gaps and dodge the chaos!</p>
       <button class="play-button" id="start">LET'S PLAY <span>➜</span></button>
       <div class="intro-foot"><span class="avatars"><i>●</i><i>●</i><i>●</i></span><span>BIG FUN. LITTLE BEANS.</span></div>
     </section>
@@ -31,7 +32,7 @@
     <div class="bottom-bar" id="bottom-bar"><div class="controls-help"><div class="key-group"><kbd>W</kbd><span><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span></div><div><strong>MOVE AROUND</strong><small>Use WASD or arrow keys</small></div><div class="help-line"></div><kbd class="space-key">SPACE</kbd><div><strong>JUMP</strong><small>Leap over the gaps</small></div></div><button class="restart" id="restart">↻ <span>RESTART</span></button></div>
     <div class="mobile-controls" id="mobile-controls"><div class="joystick" id="joystick"><div class="joystick-inner" id="joystick-inner"></div><span>MOVE</span></div><button class="jump-button" id="jump" aria-label="Jump"><span>↑</span>JUMP</button></div>
     <div class="toast" id="toast"></div>
-    <div class="finish-overlay hidden" id="finish"><div class="finish-card"><div class="finish-star">★</div><div class="eyebrow">YOU MADE IT!</div><h2>FANTASTIC<br><em>FINISH!</em></h2><p>You bounced your way to the top.</p><div class="finish-time"><small>YOUR TIME</small><strong id="final-time">00:00.00</strong></div><button class="play-button" id="again">PLAY AGAIN <span>➜</span></button></div></div>
+    <div class="finish-overlay hidden" id="finish"><div class="finish-card"><div class="finish-star">★</div><div class="eyebrow" id="finish-eyebrow">YOU MADE IT!</div><h2 id="finish-title">FANTASTIC<br><em>FINISH!</em></h2><p id="finish-message">You bounced your way to the top.</p><div class="finish-time"><small>YOUR TIME</small><strong id="final-time">00:00.00</strong></div><button class="play-button" id="again">NEXT ROUND <span>➜</span></button></div></div>
   </div>
   <script type="module" src="/src/main.js"></script>
 </body>
